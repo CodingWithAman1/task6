@@ -1,0 +1,194 @@
+{
+  "code": "de_DE",
+  "label": "Deutsch (Deutschland)",
+  "shortLabel": "DE",
+  "fakerLocale": "de",
+  "dateLocale": "de-DE",
+  "ui": {
+    "appTitle": "Filmarchiv",
+    "appSubtitle": "Prozeduraler Filmkatalog",
+    "language": "Sprache",
+    "seed": "Seed",
+    "randomSeed": "Zufälliger Seed",
+    "likesAvg": "Likes / Film",
+    "reviewsAvg": "Kritiken / Film",
+    "tableView": "Tabelle",
+    "galleryView": "Galerie",
+    "exportZip": "ZIP exportieren",
+    "exporting": "Videos werden gepackt...",
+    "exportHint": "Trailer der aktuellen Tabellenseite als ZIP mit MP4-Dateien laden",
+    "colIndex": "Nr.",
+    "colTitle": "Titel",
+    "colActors": "Besetzung",
+    "colYear": "Jahr",
+    "colGenre": "Genre",
+    "colExpand": "Details",
+    "page": "Seite",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "playTrailer": "Trailer abspielen",
+    "pause": "Pause",
+    "replay": "Nochmal",
+    "mute": "Stumm",
+    "unmute": "Ton an",
+    "downloadMp4": "MP4 laden",
+    "downloading": "Wird gerendert...",
+    "director": "Regie",
+    "runtime": "Laufzeit",
+    "minutes": "Min.",
+    "studio": "Studio",
+    "likes": "Likes",
+    "reviews": "Kritiken",
+    "noReviews": "Noch keine Kritiken vorhanden.",
+    "showDetails": "Kritiken & Likes",
+    "hideDetails": "Ausblenden",
+    "loading": "Katalog wird erzeugt...",
+    "loadMore": "Weiter scrollen für mehr Filme",
+    "errorLoad": "Filme konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "closeTrailer": "Schließen",
+    "trailerFrameHint": "Klicken zum Abspielen",
+    "seriesBadge": "Serie",
+    "seasonsLabel": "Staffeln",
+    "episodesLabel": "Folgen",
+    "seasonLabel": "Staffel",
+    "movieBadge": "Film"
+  },
+  "certificates": ["FSK 0", "FSK 6", "FSK 12", "FSK 16", "FSK 18"],
+  "genres": [
+    { "id": "noir", "label": "Krimi Noir", "moods": ["noir", "urban", "night", "rain"] },
+    { "id": "scifi", "label": "Science-Fiction", "moods": ["scifi", "night", "urban", "space"] },
+    { "id": "action", "label": "Action", "moods": ["action", "urban", "warm", "night"] },
+    { "id": "thriller", "label": "Thriller", "moods": ["mystery", "night", "rain", "urban"] },
+    { "id": "horror", "label": "Horror", "moods": ["horror", "mystery", "night", "winter"] },
+    { "id": "drama", "label": "Drama", "moods": ["drama", "warm", "urban", "nature"] },
+    { "id": "romance", "label": "Romantik", "moods": ["romance", "warm", "urban", "ocean"] },
+    { "id": "fantasy", "label": "Fantasy", "moods": ["fantasy", "nature", "epic", "winter"] },
+    { "id": "western", "label": "Western", "moods": ["western", "warm", "action", "nature"] },
+    { "id": "mystery", "label": "Mystery", "moods": ["mystery", "noir", "ocean", "rain"] },
+    { "id": "comedy", "label": "Komödie", "moods": ["comedy", "warm", "urban", "drama"] },
+    { "id": "adventure", "label": "Abenteuer", "moods": ["epic", "nature", "ocean", "action"] }
+  ],
+  "titleTemplates": [
+    "Die {adj} {noun}",
+    "{adj} {noun}",
+    "{noun} aus {noun2}",
+    "Im Schatten der {noun}",
+    "Letzter Zug nach {place}",
+    "{noun} über {place}",
+    "{adj} {noun}: {sub}",
+    "Nacht in {place}",
+    "Ohne {noun2}",
+    "{number}. {noun}",
+    "Nach der {noun}",
+    "{noun} & {noun2}",
+    "Briefe aus {place}",
+    "Zwischen {noun} und {noun2}",
+    "Jenseits von {place}"
+  ],
+  "vocab": {
+    "adjectives": [
+      "Stille", "Zerbrochene", "Goldene", "Silberne", "Ferne", "Dunkle",
+      "Letzte", "Kalte", "Verlorene", "Gläserne", "Rote", "Nächtliche",
+      "Eiserne", "Alte", "Tiefe", "Blasse", "Rasende", "Verborgene",
+      "Graue", "Weiße", "Schwarze", "Stumme", "Wilde", "Kühle"
+    ],
+    "nouns": [
+      "Küste", "Stunde", "Brücke", "Spur", "Stimme", "Lüge", "Nacht",
+      "Laterne", "Grenze", "Welle", "Antwort", "Station", "Passage", "Flut",
+      "Schicht", "Nachricht", "Wahrheit", "Reise", "Insel", "Fähre", "Kammer",
+      "Bühne", "Akte", "Bucht", "Gasse", "Kälte", "Wolke", "Straße"
+    ],
+    "secondNouns": [
+      "Asche", "Glas", "Staub", "Salz", "Rauch", "Donner", "Regen", "Stahl",
+      "Samt", "Eis", "Nebel", "Stille", "Gold", "Feuer", "Morgen", "Holz",
+      "Beton", "Licht", "Schatten"
+    ],
+    "verbs": [
+      "Suche nach", "Flucht aus", "Rückkehr nach", "Begegnung mit"
+    ],
+    "places": [
+      "Bremen", "Lübeck", "Freiburg", "Wismar", "Altona", "Sylt",
+      "Regensburg", "Weimar", "Kiel", "Münster", "Augsburg", "Trier",
+      "Koblenz", "Flensburg", "Konstanz"
+    ],
+    "subtitles": [
+      "Plus", "Teil II", "Stunde Null", "Nachspiel", "Neuanfang", "Nachtschicht",
+      "Im Nebel", "Ohne Rückkehr", "Erstes Licht", "Letzter Ruf"
+    ],
+    "numbers": ["Vierte", "Siebte", "Neunte", "Elfte", "Dreizehnte", "Sechzehnte"]
+  },
+  "studioPrefixes": [
+    "Nordlicht", "Alster", "Rheinland", "KinoWerk", "Hafenstadt", "Silberstreif",
+    "Linden", "Kontor", "Polarstern", "Atlas", "Brücken"
+  ],
+  "studioSuffixes": [
+    "Film", "Pictures", "Produktion", "Verleih", "Studios", "Kino"
+  ],
+  "trailer": {
+    "releaseLines": [
+      "DIESEN HERBST",
+      "DIESEN WINTER",
+      "DIESEN SOMMER",
+      "IM FRÜHJAHR",
+      "NUR IM KINO",
+      "BALD IN DEN KINOS"
+    ],
+    "studioTemplates": [
+      "{studio} PRÄSENTIERT",
+      "EIN FILM VON {studio}",
+      "AUS DEM HAUSE {studio}"
+    ],
+    "starringLabel": "MIT",
+    "directedByLabel": "REGIE",
+    "endingLines": [
+      "DEMNÄCHST IM KINO",
+      "EIN UNVERGESSLICHES KINOERLEBNIS",
+      "BALD ÜBERALL IM KINO"
+    ],
+    "taglines": [
+      "Jedes Schweigen verbirgt ein Geständnis.",
+      "Manche Straßen führen nur in eine Richtung.",
+      "Wenn das Licht ausgeht, beginnt die Wahrheit.",
+      "Eine einzige Nacht, um alles zu ändern.",
+      "Nichts bleibt für immer unter der Flut begraben.",
+      "Die Vergangenheit holt jeden früher oder später ein.",
+      "Keine Karte. Kein Ausweg. Kein Zurück.",
+      "Zwischen Nebel und Licht entscheidet sich alles."
+    ]
+  },
+  "reviews": {
+    "openers": [
+      "Ehrlich gesagt habe ich nicht erwartet, dass mich der Film so packt.",
+      "Nur kurz reingeschaut und am Ende bis nach dem Abspann sitzen geblieben.",
+      "Das Tempo braucht einen Moment, doch dann entfaltet die Geschichte echte Sogwirkung.",
+      "Eine angenehm unaufgeregte Produktion mit viel Gespür für Atmosphäre.",
+      "An einem verregneten Abend völlig unvorbereitet gesehen und sofort begeistert gewesen.",
+      "Nicht jede Szene sitzt perfekt, aber die Stimmung trägt mühelos darüber hinweg.",
+      "Man spürt in jeder Einstellung, wie viel Sorgfalt in diesem Stoff steckt."
+    ],
+    "middles": [
+      "Kameraarbeit und Tonspur erzählen hier oft mehr als die Dialoge.",
+      "Die Hauptrolle hält den gesamten Film glaubwürdig zusammen.",
+      "Gerade die Nebenfiguren sorgen für die stärksten Momente.",
+      "Die Musik schleicht sich leise an und trifft genau den richtigen Ton.",
+      "Der Schnitt wirkt ruhig und präzise, besonders in den stillen Passagen.",
+      "Einige Wendungen ahnt man voraus, trotzdem verfehlen sie ihre Wirkung nicht.",
+      "Das Szenenbild fühlt sich angenehm echt und gelebt an."
+    ],
+    "closers": [
+      "Ein lohnender Filmabend für alle, die ruhiges Spannungskino mögen.",
+      "Habe ich sofort zwei Freunden weiterempfohlen.",
+      "Würde ich ohne zu zögern noch einmal ansehen.",
+      "Kein makelloses Meisterwerk, aber eindeutig ein Highlight des Jahres.",
+      "Am besten einfach darauf einlassen und die Atmosphäre wirken lassen.",
+      "Dieses letzte Bild ging mir noch stundenlang nicht aus dem Kopf."
+    ]
+  },
+  "series": {
+    "seasonTemplates": [
+      "Der Anfang", "Nachbeben", "Kein Zurück", "Hochwasser", "Störsignale",
+      "Winterprotokoll", "Zweiter Akt", "Glashorizont", "Das Finale"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "noir-rain-street",
+    "src": "/scenes/noir-rain-street.jpg",
+    "moods": ["noir", "rain", "urban", "night", "mystery", "drama"],
+    "focal": { "x": 0.5, "y": 0.52 }
+  },
+  {
+    "id": "cyberpunk-alley",
+    "src": "/scenes/cyberpunk-alley.jpg",
+    "moods": ["scifi", "urban", "night", "rain", "action", "noir"],
+    "focal": { "x": 0.5, "y": 0.5 }
+  },
+  {
+    "id": "desert-highway-chase",
+    "src": "/scenes/desert-highway-chase.jpg",
+    "moods": ["action", "western", "warm", "nature", "comedy", "adventure"],
+    "focal": { "x": 0.48, "y": 0.56 }
+  },
+  {
+    "id": "orbital-station",
+    "src": "/scenes/orbital-station.jpg",
+    "moods": ["scifi", "space", "night", "epic", "drama", "mystery"],
+    "focal": { "x": 0.5, "y": 0.46 }
+  },
+  {
+    "id": "dark-warehouse-lights",
+    "src": "/scenes/dark-warehouse-lights.jpg",
+    "moods": ["mystery", "action", "urban", "noir", "drama", "horror"],
+    "focal": { "x": 0.5, "y": 0.5 }
+  },
+  {
+    "id": "medieval-castle-mist",
+    "src": "/scenes/medieval-castle-mist.jpg",
+    "moods": ["fantasy", "epic", "nature", "drama", "romance", "warm"],
+    "focal": { "x": 0.5, "y": 0.45 }
+  },
+  {
+    "id": "snowy-cabin-night",
+    "src": "/scenes/snowy-cabin-night.jpg",
+    "moods": ["winter", "horror", "mystery", "drama", "romance", "warm"],
+    "focal": { "x": 0.5, "y": 0.56 }
+  },
+  {
+    "id": "stormy-lighthouse",
+    "src": "/scenes/stormy-lighthouse.jpg",
+    "moods": ["ocean", "horror", "mystery", "rain", "epic", "adventure"],
+    "focal": { "x": 0.48, "y": 0.48 }
+  },
+  {
+    "id": "swamp-lantern-boat",
+    "src": "/scenes/swamp-lantern-boat.jpg",
+    "moods": ["mystery", "horror", "nature", "night", "rain", "romance"],
+    "focal": { "x": 0.52, "y": 0.55 }
+  }
+]

@@ -1,0 +1,222 @@
+{
+  "code": "en_US",
+  "default": true,
+  "label": "English (USA)",
+  "shortLabel": "EN",
+  "fakerLocale": "en_US",
+  "dateLocale": "en-US",
+  "ui": {
+    "appTitle": "Reel Archive",
+    "appSubtitle": "Procedural film catalog",
+    "language": "Language",
+    "seed": "Seed",
+    "randomSeed": "Random seed",
+    "likesAvg": "Likes / movie",
+    "reviewsAvg": "Reviews / movie",
+    "tableView": "Table",
+    "galleryView": "Gallery",
+    "exportZip": "Export ZIP",
+    "exporting": "Packing videos...",
+    "exportHint": "Download trailers for the current table page as a ZIP of MP4 files",
+    "colIndex": "#",
+    "colTitle": "Title",
+    "colActors": "Cast",
+    "colYear": "Year",
+    "colGenre": "Genre",
+    "colExpand": "Details",
+    "page": "Page",
+    "prev": "Previous",
+    "next": "Next",
+    "playTrailer": "Play trailer",
+    "pause": "Pause",
+    "replay": "Replay",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "downloadMp4": "Download MP4",
+    "downloading": "Rendering...",
+    "director": "Directed by",
+    "runtime": "Runtime",
+    "minutes": "min",
+    "studio": "Studio",
+    "likes": "Likes",
+    "reviews": "Reviews",
+    "noReviews": "No reviews for this title yet.",
+    "showDetails": "Reviews & likes",
+    "hideDetails": "Hide details",
+    "loading": "Generating catalog...",
+    "loadMore": "Scroll for more titles",
+    "errorLoad": "Could not load movies from the server.",
+    "retry": "Try again",
+    "closeTrailer": "Close",
+    "trailerFrameHint": "Click to play preview",
+    "seriesBadge": "Series",
+    "seasonsLabel": "seasons",
+    "episodesLabel": "ep.",
+    "seasonLabel": "Season",
+    "movieBadge": "Film"
+  },
+  "certificates": ["G", "PG", "PG-13", "R", "NR"],
+  "genres": [
+    { "id": "noir", "label": "Crime Noir", "moods": ["noir", "urban", "night", "rain"] },
+    { "id": "scifi", "label": "Sci-Fi", "moods": ["scifi", "night", "urban", "space"] },
+    { "id": "action", "label": "Action", "moods": ["action", "urban", "warm", "night"] },
+    { "id": "thriller", "label": "Thriller", "moods": ["mystery", "night", "rain", "urban"] },
+    { "id": "horror", "label": "Horror", "moods": ["horror", "mystery", "night", "winter"] },
+    { "id": "drama", "label": "Drama", "moods": ["drama", "warm", "urban", "nature"] },
+    { "id": "romance", "label": "Romance", "moods": ["romance", "warm", "urban", "ocean"] },
+    { "id": "fantasy", "label": "Fantasy", "moods": ["fantasy", "nature", "epic", "winter"] },
+    { "id": "western", "label": "Western", "moods": ["western", "warm", "action", "nature"] },
+    { "id": "mystery", "label": "Mystery", "moods": ["mystery", "noir", "ocean", "rain"] },
+    { "id": "comedy", "label": "Comedy", "moods": ["comedy", "warm", "urban", "drama"] },
+    { "id": "adventure", "label": "Adventure", "moods": ["epic", "nature", "ocean", "action"] }
+  ],
+  "titleTemplates": [
+    "The {adj} {noun}",
+    "{adj} {noun}",
+    "{noun} of {noun2}",
+    "The {noun} Beneath the {noun2}",
+    "{verb} the {noun}",
+    "Last {noun} to {place}",
+    "{adj} {noun}: {sub}",
+    "Midnight in {place}",
+    "A {adj} Kind of {noun}",
+    "{noun} Without {noun2}",
+    "The {number}th {noun}",
+    "{place} {noun}",
+    "After the {noun}",
+    "Zero {noun}",
+    "Fast {noun} {sub}",
+    "Beyond {place}",
+    "{noun} & {noun2}",
+    "Letters from {place}"
+  ],
+  "vocab": {
+    "adjectives": [
+      "Silent", "Hollow", "Velvet", "Broken", "Golden", "Paper", "Silver", "Fading",
+      "Glass", "Wild", "Shattered", "Copper", "Forgotten", "Electric", "Distant",
+      "Frozen", "Restless", "Midnight", "Quiet", "Bitter", "Scarlet", "Wandering",
+      "Iron", "Neon", "Coastal", "Hidden", "Second", "Burning", "Narrow", "Fallen",
+      "Borrowed", "Fast", "Northern", "Gentle", "Sudden", "Vanishing", "Crooked"
+    ],
+    "nouns": [
+      "Harbor", "Signal", "Echo", "Meridian", "Alibi", "Compass", "Witness",
+      "Orchard", "Lantern", "Passenger", "Detour", "Horizon", "Mirror", "Shadow",
+      "Promise", "Station", "Frequency", "Canyon", "Drift", "Cipher", "Bridge",
+      "Portrait", "Shoreline", "Corridor", "Ransom", "Arcade", "Winter", "Ember",
+      "Tide", "Highway", "Motel", "Clockwork", "Carrot", "Archive", "Vesper",
+      "Passage", "Frontier", "Beacon", "Storm"
+    ],
+    "secondNouns": [
+      "Ash", "Glass", "Dust", "Salt", "Smoke", "Thunder", "Rain", "Steel",
+      "Velvet", "Static", "Memory", "Mercy", "Cinder", "Amber", "Silence",
+      "Frost", "Cedar", "Noise", "Gold", "Tomorrow", "Cedarwood", "Gravity",
+      "Paper", "Marble", "Coal", "Silver", "Tides"
+    ],
+    "verbs": [
+      "Chasing", "Crossing", "Breaking", "Finding", "Leaving", "Catching",
+      "Burning", "Losing", "Stealing", "Mapping", "Calling", "Waiting for"
+    ],
+    "places": [
+      "Reno", "Aberdeen", "Santa Fe", "Duluth", "Harborview", "Redrock",
+      "Cinder Bay", "Laredo", "Astoria", "Northgate", "Port Mercy", "Mercer Street",
+      "Silverton", "Coldwater", "New Harbor", "Highland", "Briarwood"
+    ],
+    "subtitles": [
+      "Plus", "Reloaded", "Zero Hour", "Part II", "First Light", "Aftermath",
+      "Night Shift", "Unfiltered", "Overdrive", "The Reckoning", "Last Call",
+      "Director's Cut", "Revisited", "No Return", "Encore"
+    ],
+    "numbers": ["Four", "Seven", "Nine", "Eleven", "Thirteen", "Fourteen", "Nineteen"]
+  },
+  "studioPrefixes": [
+    "Silverline", "Redwood", "Harborview", "Ironclad", "Northstar", "Paloma",
+    "Lantern", "Marquee", "Copperfield", "Crescent", "Alder", "Keystone"
+  ],
+  "studioSuffixes": [
+    "Pictures", "Films", "Releasing", "Cinema", "Studios", "Entertainment", "Productions"
+  ],
+  "trailer": {
+    "releaseLines": [
+      "THIS FALL",
+      "THIS WINTER",
+      "THIS SUMMER",
+      "NEXT SPRING",
+      "ONLY IN THEATERS",
+      "IN SELECT CINEMAS"
+    ],
+    "studioTemplates": [
+      "{studio} PRESENTS",
+      "A {studio} FILM",
+      "FROM {studio}"
+    ],
+    "starringLabel": "STARRING",
+    "directedByLabel": "DIRECTED BY",
+    "endingLines": [
+      "COMING SOON",
+      "EXPERIENCE IT ON THE BIG SCREEN",
+      "IN THEATERS EVERYWHERE",
+      "DON'T MISS IT"
+    ],
+    "taglines": [
+      "Every silence hides a confession.",
+      "Some roads only run one way.",
+      "When the lights go out, the truth walks in.",
+      "One chance to rewrite the night.",
+      "Nothing stays buried under the tide.",
+      "Hold your breath until the final frame.",
+      "What we leave behind always finds us.",
+      "The future arrives earlier than expected.",
+      "No map. No mercy. No turning back.",
+      "Built on secrets. Broken by memory.",
+      "Across every border, the signal remains."
+    ]
+  },
+  "reviews": {
+    "openers": [
+      "Honestly did not expect to enjoy this as much as I did.",
+      "Sat down for ten minutes out of curiosity and stayed through the credits.",
+      "The pacing takes a beat to find its rhythm, then suddenly it clicks.",
+      "A surprisingly confident production that wears its influences lightly.",
+      "Went in completely blind on a rainy Tuesday and walked away impressed.",
+      "Not every scene lands cleanly, yet the atmosphere carries it effortlessly.",
+      "You can tell everyone on set was having a good time with this script.",
+      "It feels like the kind of movie you stumble onto at midnight and remember for weeks.",
+      "A bit messy in the middle act, but there is real heart behind it.",
+      "The cinematography alone justifies watching it on the biggest screen you own.",
+      "My expectations were modest, so the second-half turn caught me off guard.",
+      "Rare to see something this unhurried without ever turning dull."
+    ],
+    "middles": [
+      "The lighting and sound design pull way more weight than the dialogue.",
+      "The lead performance keeps everything grounded even when the plot gets wild.",
+      "A couple of supporting characters steal almost every scene they walk into.",
+      "The score creeps up quietly and hits right when the tension peaks.",
+      "Editing feels crisp, especially during the quieter conversations.",
+      "Some twists are easy to spot coming, though the payoff still stings.",
+      "The set design has a lived-in warmth that modern releases often miss.",
+      "There is a ten-minute sequence in the middle that feels unforgettable.",
+      "Dialogue snaps along nicely without trying too hard to sound clever.",
+      "It leans into mood over spectacle, which works remarkably well here.",
+      "The chemistry between the two leads does most of the heavy lifting.",
+      "A few abrupt cuts break the spell briefly before the momentum returns."
+    ],
+    "closers": [
+      "Worth an evening if you appreciate mood and character work.",
+      "Definitely recommending this one to friends who like slow burns.",
+      "Would happily rewatch it just to catch the details I missed.",
+      "Not quite a classic, yet easily one of the better picks this year.",
+      "Give it twenty minutes and let it settle in.",
+      "Left the room thinking about that final shot for hours.",
+      "Solid popcorn fare with a sharper edge than expected.",
+      "It could have trimmed fifteen minutes, still glad I saw it.",
+      "A memorable little gem that deserves a wider audience.",
+      "Flawed, ambitious, and genuinely hard to forget."
+    ]
+  },
+  "series": {
+    "seasonTemplates": [
+      "The Beginning", "Aftershocks", "No Return", "High Tide", "Broken Signals",
+      "Winter Protocol", "Second Act", "Glass Horizon", "Crossfire", "The Finale"
+    ]
+  }
+}
